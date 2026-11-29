@@ -1,0 +1,7 @@
+.venv/
+.my_venv/
+.idea/
+__pycache__/
+*.pyc
+*.rar
+~$*.docx
